@@ -1,0 +1,42 @@
+{
+  "base_console_url": "https://console.thebackend.io/ko",
+  "email": "",
+  "password": "",
+  "headless": false,
+  "dry_run": true,
+  "notice": {
+    "title": "[Notice] Update",
+    "content": "영문 공지 내용을 입력하세요.",
+    "ko_title": "한글 공지 제목",
+    "ko_content": "한글 공지 내용을 입력하세요.",
+    "link_button_name": "자세히 보기",
+    "link_url": "https://example.com/notice",
+    "image_path": "banner.png"
+  },
+  "projects": [
+    {
+      "enabled": true,
+      "name": "Mr.Hero_Test",
+      "match": "Test",
+      "url": "https://console.thebackend.io/ko/project/REPLACE_WITH_PROJECT_URL"
+    },
+    {
+      "enabled": false,
+      "name": "",
+      "match": "",
+      "url": ""
+    },
+    {
+      "enabled": false,
+      "name": "",
+      "match": "",
+      "url": ""
+    },
+    {
+      "enabled": false,
+      "name": "",
+      "match": "",
+      "url": ""
+    }
+  ]
+}
